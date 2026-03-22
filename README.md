@@ -1,5 +1,3 @@
-# cursorglow-privacy-policy
-Privacy Policy for CursorGlow browser extension
 # Privacy Policy — CursorGlow
 
 **Last updated:** March 22, 2026
